@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
 ## Stack
 |  |
 | ------- |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1048-longest-string-chain](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1048-longest-string-chain) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
 ## Sliding Window
 |  |
 | ------- |
@@ -257,4 +259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Counting
+|  |
+| ------- |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
 <!---LeetCode Topics End-->
