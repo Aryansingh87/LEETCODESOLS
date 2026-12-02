@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0224-basic-calculator](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0402-remove-k-digits) |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 | [0735-asteroid-collision](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0735-asteroid-collision) |
 | [0853-car-fleet](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0907-sum-of-subarray-minimums) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0518-coin-change-ii) |
 | [0622-design-circular-queue](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0622-design-circular-queue) |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0735-asteroid-collision](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0735-asteroid-collision) |
 | [0741-cherry-pickup](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0741-cherry-pickup) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0402-remove-k-digits) |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 | [0853-car-fleet](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0907-sum-of-subarray-minimums) |
 ## Dynamic Programming
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Depth-First Search
 |  |
@@ -195,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Knapsack Problem
 |  |
@@ -263,4 +268,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
