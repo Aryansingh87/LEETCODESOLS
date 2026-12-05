@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1402-reducing-dishes) |
 | [1463-cherry-pickup-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1463-cherry-pickup-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1480-running-sum-of-1d-array) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2498-frog-jump-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2498-frog-jump-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1402-reducing-dishes](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1402-reducing-dishes) |
 | [1463-cherry-pickup-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1463-cherry-pickup-ii) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [3693-climbing-stairs-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3693-climbing-stairs-ii) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0853-car-fleet) |
 | [1048-longest-string-chain](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1048-longest-string-chain) |
 | [1402-reducing-dishes](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1402-reducing-dishes) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
