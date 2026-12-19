@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0300-longest-increasing-subsequence](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0312-burst-balloons) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0064-minimum-path-sum) |
+| [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0741-cherry-pickup](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0741-cherry-pickup) |
 | [1463-cherry-pickup-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1463-cherry-pickup-ii) |
 | [1861-rotating-the-box](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1861-rotating-the-box) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Binary Tree
@@ -301,10 +304,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
