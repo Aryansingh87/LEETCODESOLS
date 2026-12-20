@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0907-sum-of-subarray-minimums) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1019-next-greater-node-in-linked-list) |
+| [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 | [1048-longest-string-chain](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1048-longest-string-chain) |
 | [1402-reducing-dishes](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1402-reducing-dishes) |
 | [1463-cherry-pickup-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1463-cherry-pickup-ii) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0741-cherry-pickup](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0741-cherry-pickup) |
+| [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 | [1463-cherry-pickup-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1463-cherry-pickup-ii) |
 | [1861-rotating-the-box](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1861-rotating-the-box) |
 ## Tree
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Binary Tree
 |  |
@@ -306,11 +309,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
