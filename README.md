@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1844-replace-all-digits-with-characters) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Stack
 |  |
 | ------- |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2295-replace-elements-in-an-array) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Sliding Window
 |  |
 | ------- |
