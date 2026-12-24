@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Binary Tree
@@ -316,15 +317,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
