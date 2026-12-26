@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3693-climbing-stairs-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3693-climbing-stairs-ii) |
+| [3842-toggle-light-bulbs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Enumeration
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0735-asteroid-collision) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2295-replace-elements-in-an-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
 |  |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1402-reducing-dishes) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3223-minimum-length-of-string-after-operations](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
