@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1028-recover-a-tree-from-preorder-traversal) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0494-target-sum) |
+| [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1020-number-of-enclaves) |
 ## Union-Find
@@ -346,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0802-find-eventual-safe-states) |
 ## Graph Coloring
 |  |
@@ -365,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
