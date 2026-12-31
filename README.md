@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1791-find-center-of-star-graph) |
 ## Graph Coloring
 |  |
 | ------- |
