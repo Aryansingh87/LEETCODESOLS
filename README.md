@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0300-longest-increasing-subsequence) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2498-frog-jump-ii](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2498-frog-jump-ii) |
@@ -395,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
