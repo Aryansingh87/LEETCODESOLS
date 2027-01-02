@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1529-minimum-suffix-flips](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1529-minimum-suffix-flips) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1048-longest-string-chain](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1048-longest-string-chain) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2295-replace-elements-in-an-array) |
 | [2716-minimize-string-length](https://github.com/Aryansingh87/LEETCODESOLS/tree/master/2716-minimize-string-length) |
